@@ -9,4 +9,4 @@ Hardware Requirements: Oculus Quest 2
 
 Target Audience: Anyone who enjoys pirates, sailing, sword or pistol combat, and VR
 
-Game Synopsis: You're the captain of a pirate ship, you're tasked with steering your ship to avoid obstacles and defending it against various types of enemies who are boarding to steal your cargo.
+Game Synopsis: You're the a pirate captain on the return voyage after gathering treasure. You must balance steering your ship to avoid oncoming rocks and debris as well as defending your cargo against 3 different enemy types (human pirates, skeletons, and fish men) who are boarding to send you, your ship, and your cargo on a date with Davy Jones' Locker.
