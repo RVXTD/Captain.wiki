@@ -1,12 +1,13 @@
-# Features
+### Features
 
-### Interaction Mechanisms 
-### **Interation (Sword/Pistol)**
+###  Interaction Mechanisms 
+## Combat (Sword/Pistol)**
 * Motion-based combat: Player physically swings the controller to attack
-* Shooting: The player aims with the controller and presses a button to fire
+* Shooting: The player aims with the controller and presses a button to shoot the pistol
 
-**### Steering the ship**
+## Steering the ship**
 * The Player grabs the steering wheel using the bumping buttons and can tilt the controllers to steer
+* Player can interact with the anchor to get the ship to start moving
 
 ## Movement
 * Player turns the headset to move the camera
